@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Positioning – Correct Absolute</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: system-ui, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #0f172a;
+            color: #e5e7eb;
+            padding: 3rem;
+        }
+
+        /* Base box */
+        .demo {
+            padding: 1rem;
+            border: 3px solid;
+            border-radius: 12px;
+            background: #020617;
+            margin-bottom: 2rem;
+            width: 60%;
+        }
+
+        /* Relative */
+        .relative {
+            position: relative;
+            left: 30px;
+            border-color: #38bdf8;
+        }
+
+        /* Absolute container */
+        .wrapper {
+            position: relative;
+            /* KEY POINT */
+            height: 160px;
+            border: 2px dashed #475569;
+            border-radius: 12px;
+            padding: 1rem;
+            margin-bottom: 2rem;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 40px;
+            left: 30px;
+            border-color: #f97316;
+        }
+
+        /* Sticky */
+        .sticky {
+            position: sticky;
+            top: 20px;
+            border-color: #eab308;
+            background: #1e293b;
+        }
+
+        /* Fixed */
+        .fixed {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 260px;
+            border-color: #22c55e;
+            background: #052e16;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>CSS Positioning (Corrected)</h2>
+
+    <div class="demo relative">
+        <strong>Relative</strong><br>
+        Moves relative to itself.
+    </div>
+
+    <div class="wrapper">
+        <div class="demo absolute">
+            <strong>Absolute</strong><br>
+            Positioned relative to its parent.
+        </div>
+    </div>
+
+    <div class="demo sticky">
+        <strong>Sticky</strong><br>
+        Scroll to see sticky behavior.
+    </div>
+
+    <div style="height: 900px;"></div>
+
+    <div class="demo fixed">
+        <strong>Fixed</strong><br>
+        Always fixed to viewport.
+    </div>
+
+</body>
+
+</html>
